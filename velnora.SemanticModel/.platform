@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "velnora"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "24537a21-097b-4d5f-983c-2bb56950aedc"
+  }
+}
